@@ -24,6 +24,7 @@ public class ExternalApiTokenManager {
         if (token == null || isExpired()) {
             login();
         }
+
         return token;
     }
 
